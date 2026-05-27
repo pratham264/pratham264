@@ -1,5 +1,5 @@
 # 💫 About Me:
-A Unity-based game with creative gameplay ideas and immersive mechanics.<br>Game projects, creative concepts, and anything fun related to development.<br>Kickstarting my career in the gaming industry and improving my skills.<br>Advanced Unity development, game design, and multiplayer systems.<br>Most of my game ideas come randomly at night while listening to music
+A Unity-based game dev with creative gameplay ideas and immersive mechanics.<br>Game projects, creative concepts, and anything fun related to development.<br>Kickstarting my career in the gaming industry and improving my skills.<br>Advanced Unity development, game design, and multiplayer systems.<br>Most of my game ideas come randomly at night while listening to music
 
 
 ## 🌐 Socials:
